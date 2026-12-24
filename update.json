@@ -1,7 +1,7 @@
 {
-  "versionCode": 494,
-  "version": "4.9.4 beta",
-  "date": "2026-12-25 03:05",
-  "changelog": "• 4.9.4 beta: إصلاح حلقة تنبيه التحديث — لا تنبيه إلا لإصدار أحدث فعلاً من المثبّت، و«لاحقاً» تُخفي هذا الإصدار نهائياً\n• سما دبي عادت عبر Dubai+ الرسمي داخل التطبيق (لا بث مباشر قانوني آخر)\n• جديد: دليل EPG بالساعات، تذكير مشاهدة/تسجيل، تقرير أهل ووقت شاشة، مساعد صوتي عربي (شغّل MBC 1 / سما دبي / الطقس)، ألعاب ورسم بالريموت، ملفات عائلة، شعارات HD أوضح\n• 24 قناة + سما دبي (Dubai+)، مقدمة 3 دقائق، قفل PIN، علم صحيح\n• 4.9.4 beta: update-alert loop fixed (only remote newer than installed, Later dismisses that version forever)\n• Sama Dubai back via official Dubai+ inside app, EPG guide, reminder, parental/screen-time report, Arabic voice assistant, games & drawing, family profiles, HD logos",
-  "apkUrl": "https://muse.ai/files/1470287939509750/1216222444164807/fdgno5sul1jjhht2osxmma56/Tabae-v4.9.4-beta.apk"
+  "versionCode": 495,
+  "version": "4.9.5 beta",
+  "date": "2026-12-25 03:15",
+  "changelog": "• 4.9.5 beta: 📞 اتصل الآن! اسم مستخدم وكلمة مرور يتذكّرهما التطبيق (مشفّرة محلياً)\n• أشخاص ومجموعات ومحادثات، اجتماعات برقم سهل من 6 أرقام والمضيف يوافق أو يرفض الدخول، والمسموح لهم يدخلون مباشرة، والمضيف يعدّل الاجتماع\n• مكالمات فيديو وصوت حقيقية عبر Agora SDK داخل التطبيق — ضع Agora App ID في إعداد Agora داخل التطبيق فقط (لا ترسله في المحادثة)\n• مشاركة شاشة التلفزيون، طلب إذن الميكروفون والكاميرا والإشعارات، مكالمة واردة بملء الشاشة، ورسالة تظهر يسار الشاشة فوق التطبيقات الأخرى\n• أسماء الأعضاء تظهر في الاجتماع، كتم/كاميرا/إنهاء، رسائل داخل المكالمة\n• 24 قناة + سما دبي (Dubai+) كما هي، مقدمة 3 دقائق، قفل PIN، علم صحيح\n• 4.9.5 beta: 📞 Call Now! remembered username/password (hashed locally), people/groups/chats, meetings with easy 6-digit number + host approve/deny (allowed people join directly, host can edit), real Agora video/voice calls (put App ID in Agora setup inside app only), TV screen share, mic/camera/notification permissions, full-screen incoming call, message toast on left over other apps, member names in meeting",
+  "apkUrl": "https://muse.ai/files/1470287939509750/1669475004052304/u6l2g2e0o63h7ohmzn5ohd5n/Tabae-v4.9.5-beta.apk"
 }
