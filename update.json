@@ -1,7 +1,7 @@
 {
-  "versionCode": 498,
-  "version": "4.9.8 beta",
-  "date": "2026-12-25 03:42",
-  "changelog": "• 4.9.8 beta: إصلاح «التطبيق ليس مثبتًا» — Agora الأصلي (full-sdk 4.3.2) لكل المعالجات arm64 + armeabi-v7a + x86 + x86_64، توقيع v1+v2+v3، محاذاة zipalign صحيحة\n• نسخ مقسّمة حسب المعالج أصغر حجماً إن كان التنزيل الكبير ينقطع\n• 📞 App ID الخاص بمحمد مدمج للجميع — المكالمات تعمل فوراً دون لصق أي شيء\n• تنبيه التحديث لا يطردك، اتصل الآن/أشخاص/مجموعات/محادثات/اجتماعات/مشاركة شاشة كما هي\n• 24 قناة + سما دبي (Dubai+)، مقدمة 3 دقائق، قفل PIN، علم صحيح\n• 4.9.8 beta: fixed 'App not installed' — native Agora full-sdk 4.3.2 for ALL ABIs (arm64/armeabi-v7a/x86/x86_64), v1+v2+v3 signing, correct zipalign; smaller per-ABI split APKs if the big download breaks; Mohammed's Agora App ID built in for everyone",
-  "apkUrl": "https://muse.ai/files/1470287939509750/2351509375419280/ddp0nme5r19b6bg0faf64s4y/Tabae-v4.9.8-beta-arm32.apk"
+  "versionCode": 499,
+  "version": "4.9.9 beta",
+  "date": "2026-12-25 03:51",
+  "changelog": "• 4.9.9 beta: حُذفت المكالمات وAgora نهائياً — تطبيق صغير خفيف يثبّت بسهولة\\n• 24 قناة + سما دبي (Dubai+)، مقدمة 3 دقائق، قفل PIN، علم صحيح، تنبيه تحديث لا يطردك\\n• 4.9.9 beta: calls/Agora removed completely — small light APK that installs easily; 24 UAE channels + Sama Dubai (Dubai+), intro 3 min, PIN, flag, update alert fixed",
+  "apkUrl": "https://muse.ai/files/1470287939509750/1718265263021316/jh6vjqxkwyjmcjtn3wetak07/Tabae-v4.9.9-beta.apk"
 }
