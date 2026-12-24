@@ -1,7 +1,7 @@
 {
-  "versionCode": 493,
-  "version": "4.9.3 beta",
-  "date": "2026-12-25 02:53",
-  "changelog": "• 4.9.3 beta: إصلاح انهيار WAKE_LOCK عند تشغيل قناة (صلاحية جديدة + إزالة setWakeMode) ومنع حلقة إعادة فتح التطبيق\n• طقس الإمارات الحقيقي لسبع مدن، بحث صوتي عربي/إنجليزي، توصية ذكية حسب الوقت والمفضلة\n• عرض مزدوج قناتان، ترجمة، مشاهدة جماعية، بث/مشاركة، دليل قنوات مباشر\n• خلفيات رمضان وعيد وتنين وسبايدر، صفحة كرة قدم ومرور وبنزين، تصدير/استيراد سحابي\n• 24 قناة إماراتية مختبرة كلها تعمل، مقدمة بعد 3 دقائق، قفل PIN، علم صحيح، تنبيه تحديث\n• 4.9.3 beta: WAKE_LOCK crash fixed, no reopen loop, real UAE weather 7 cities, voice search, AI recommend\n• Multi-view, subtitles toggle, watch party, cast/share, live guide, Ramadan/Eid/Dragon/Spider backgrounds\n• Football, traffic/fuel info, cloud export/import, 24 tested UAE channels all OK",
-  "apkUrl": "https://muse.ai/files/1470287939509750/1406926491393830/zr2aycazsahkd92p9moiqg5x/Tabae-v4.9.3-beta.apk"
+  "versionCode": 494,
+  "version": "4.9.4 beta",
+  "date": "2026-12-25 03:05",
+  "changelog": "• 4.9.4 beta: إصلاح حلقة تنبيه التحديث — لا تنبيه إلا لإصدار أحدث فعلاً من المثبّت، و«لاحقاً» تُخفي هذا الإصدار نهائياً\n• سما دبي عادت عبر Dubai+ الرسمي داخل التطبيق (لا بث مباشر قانوني آخر)\n• جديد: دليل EPG بالساعات، تذكير مشاهدة/تسجيل، تقرير أهل ووقت شاشة، مساعد صوتي عربي (شغّل MBC 1 / سما دبي / الطقس)، ألعاب ورسم بالريموت، ملفات عائلة، شعارات HD أوضح\n• 24 قناة + سما دبي (Dubai+)، مقدمة 3 دقائق، قفل PIN، علم صحيح\n• 4.9.4 beta: update-alert loop fixed (only remote newer than installed, Later dismisses that version forever)\n• Sama Dubai back via official Dubai+ inside app, EPG guide, reminder, parental/screen-time report, Arabic voice assistant, games & drawing, family profiles, HD logos",
+  "apkUrl": "https://muse.ai/files/1470287939509750/1216222444164807/fdgno5sul1jjhht2osxmma56/Tabae-v4.9.4-beta.apk"
 }
