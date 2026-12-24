@@ -1,7 +1,7 @@
 {
-  "versionCode": 496,
-  "version": "4.9.6 beta",
-  "date": "2026-12-25 03:23",
-  "changelog": "• 4.9.6 beta: 📞 App ID الخاص بمحمد مدمج للجميع — المكالمات تعمل فوراً دون لصق أي شيء (التجاوز اختياري في إعداد Agora)\n• إصلاح تنبيه التحديث حتى لا يطردك من التطبيق — التنبيه لإصدار أحدث فقط، ولاحقاً يخفيه نهائياً لذلك الإصدار\n• اتصل الآن/أشخاص/مجموعات/محادثات/اجتماعات برقم سهل ومضيف يوافق أو يرفض/مشاركة شاشة/مكالمة واردة بملء الشاشة كما هي\n• 24 قناة + سما دبي (Dubai+)، مقدمة 3 دقائق، قفل PIN، علم صحيح\n• 4.9.6 beta: 📞 Mohammed's Agora App ID built in for everyone — calls work instantly, nothing to paste (optional override in Agora setup); update alert fixed so it never kicks you out (only newer versions, Later dismisses that version for good); Call Now/people/groups/chats/meetings/screen share/full-screen incoming kept",
-  "apkUrl": "https://muse.ai/files/1470287939509750/1215545467797524/1ruly67li4r1vpyz85bo1nwd/Tabae-v4.9.6-beta.apk"
+  "versionCode": 497,
+  "version": "4.9.7 beta",
+  "date": "2026-12-25 03:27",
+  "changelog": "• 4.9.7 beta: إصلاح «التطبيق ليس مثبتًا» — نسخة عالمية arm64 + armeabi-v7a معاً حتى تثبت على كل التلفزيونات\n• 📞 App ID الخاص بمحمد مدمج للجميع — المكالمات تعمل فوراً دون لصق أي شيء\n• تنبيه التحديث لا يطردك، اتصل الآن/أشخاص/مجموعات/محادثات/اجتماعات/مشاركة شاشة كما هي\n• 24 قناة + سما دبي (Dubai+)، مقدمة 3 دقائق، قفل PIN، علم صحيح\n• 4.9.7 beta: fixed 'App not installed' — universal arm64 + armeabi-v7a build installs on all TVs; Mohammed's Agora App ID built in for everyone, calls work instantly; update alert never kicks you out",
+  "apkUrl": "https://muse.ai/files/1470287939509750/1177920095210333/iezkhv8clyquxcjqd4zrmmmo/Tabae-v4.9.7-beta.apk"
 }
