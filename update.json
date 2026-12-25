@@ -1,7 +1,7 @@
 {
-  "versionCode": 600,
-  "version": "6.0 Max",
-  "date": "2026-12-25 06:42",
-  "changelog": "• واجهة فخمة كحلي وذهبي مثل الصورة: قائمة جانبية (الرئيسية/البث المباشر/القنوات/المفضلة/سجل المشاهدة/التحميلات/الإعدادات)، بطل الجزيرة مباشر الآن، شاهد الآن، دول الإمارات/سوريا/تركيا، بطاقات زجاجية LIVE، أذكار/قرآن/أطفال/بدون إنترنت، باقة ذهبية ومستخدم ضيف\n• تتبع التنزيلات في أطفال وفيديوهات بدون نت: جارٍ/تم/مرفوض/فشل + التقدم % + سبب الرفض أو الفشل + مسح السجل\n• إصلاح التنقل بالريموت: القائمة الجانبية ↔ البحث ↔ الدول ↔ شبكة القنوات، تركيز ذهبي واضح\n• باقي كل شيء: 129 قناة (إمارات38 سوريا10 تركيا81) تأخير منخفض، PIN وقفل اختياري آخر الإعدادات، أذكار/قرآن ماهر، QR هاتف، ساعة 12\n• بصراحة: ليست 500 ميزة جديدة منفصلة؛ الموجود 129 قناة + عشرات الأدوات والمزايا السابقة + تغييرات هذا الإصدار\n• Luxury navy/gold UI like preview: sidebar, Al Jazeera live hero, glass LIVE cards\n• Download tracking in Kids & Videos Without Internet: downloading/done/rejected/failed + progress % + reason + clear log\n• Remote navigation fixed sidebar/search/countries/grid, gold focus\n• Honest: not 500 separate new features; 129 channels + existing tools + this release changes",
-  "apkUrl": "https://muse.ai/files/1470287939509750/1214501267643190/fzln7wl5s7i7hrogd87kj9x2/Tabae-v6.0-max.apk"
+  "versionCode": 610,
+  "version": "6.1 Max",
+  "date": "2026-12-25 07:03",
+  "changelog": "• واجهة فخمة نظيفة بدون تداخل مثل الصورة: قائمة جانبية مضغوطة كاملة، بطل صغير بأفق دبي والجزيرة، القنوات ظاهرة من أول شاشة\n• كل زر يعمل بالريموت: قائمة/بحث/شاهد الآن/مفضلة/دول الإمارات-سوريا-تركيا/قنوات/أذكار/قرآن/أطفال/بدون إنترنت\n• خلفية كحلي وذهبي هادئة بدل الأزرق الصارخ، بطاقات قنوات أصغر وأوضح\n• باقي كل شيء: 129 قناة تأخير منخفض، تتبع التنزيلات (تم/مرفوض/السبب)، PIN وقفل اختياري، أذكار/قرآن ماهر، QR، ساعة 12\n• Clean luxury UI with no overlap like the preview: compact full sidebar, small Dubai-skyline Al Jazeera hero, channels visible on first screen\n• Every button works with the remote; calm navy/gold background; smaller clear channel cards\n• Everything else kept: 129 low-latency channels, download tracking, PIN, azkar/Quran, QR",
+  "apkUrl": "https://muse.ai/files/1470287939509750/1865735164551820/ewfry0iz9o0ltzpdxqovojct/Tabae-v6.1-max.apk"
 }
