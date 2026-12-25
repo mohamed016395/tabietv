@@ -1,7 +1,7 @@
 {
-  "versionCode": 570,
-  "version": "5.7",
-  "date": "2026-12-25 05:47",
-  "changelog": "• بث أسرع بتأخير أقل: مشغّل مباشر بمخزن صغير وهدف 3 ثوانٍ، ورجوع تلقائي للمشغّل الأصلي عند الفشل\n• دول جديدة: سوريا (10 قنوات شغالة مفحوصة) وتركيا (81) + إمارات إضافية — الإجمالي 129 قناة، كلها مفحوصة بالمقطع\n• سما دبي عبر صفحة Dubai+ الرسمية الصحيحة (لا بث مباشر قانوني)\n• أذكار الصباح صوت فقط بصوت ماهر المعيقلي، وقرآن مجوّد حديث من mp3quran\n• أطفال: 100 فيديو عربي/إنجليزي (مس ريتشل، بيبي شارك، تعليم، أغاني) للمشاهدة + 28 قابلاً للتنزيل بدون إنترنت، فلاتر لغة ونوع\n• إصلاح QR الهاتف: الصق رابط يوتيوب من الهاتف، و«لا إنترنت» طبيعي لأن الصفحة من التلفزيون\n• Lower-delay live (3s target, small buffer, auto fallback)\n• Syria 10 + Turkey 81 + more UAE = 129 segment-tested channels\n• Maher morning azkar audio-only + modern Mojawwad Quran; kids 100 ar/en watch + 28 offline downloads with filters; QR phone paste fixed; Sama Dubai via correct official Dubai+ page",
-  "apkUrl": "https://muse.ai/files/1470287939509750/2017096965933412/jq0c8urnyy67ia1yhzuet7is/Tabae-v5.7.apk"
+  "versionCode": 580,
+  "version": "5.8",
+  "date": "2026-12-25 06:08",
+  "changelog": "• كل دولة في خانة واحدة: الإمارات / سوريا / تركيا، كل قنواتها فيها (إصلاح قنوات الإمارات المختارة)\n• أذكار المساء داخل التطبيق صوت فقط، تُنزَّل أول مرة ثم تعمل بدون نت (لا يوتيوب)، وأذكار الصباح تُحفظ أيضاً\n• أطفال بخيارين فقط: تنزيل QR + قائمة التنزيلات\n• خيار جديد خارج الأطفال: 🔒🎬 فيديوهات بدون إنترنت مقفل برقم سري حتى لا يدخل الأطفال، نفس QR والتنزيلات\n• تنزيل MP4/HLS المباشر عبر QR للملفات التي تملكها/العامة؛ يوتيوب المحمي بحقوق النشر لا يُنسخ ولا يُتجاوز DRM\n• Each country in its own tab: UAE / Syria / Turkey, all its channels there\n• Evening azkar in-app audio cached offline, no YouTube; kids only QR download + downloads list\n• New PIN-locked Videos Without Internet outside kids, same QR/downloads; direct MP4/HLS for own/public files only",
+  "apkUrl": "https://muse.ai/files/1470287939509750/2186901005368024/72ounr1maixwttw6jhiegub3/Tabae-v5.8.apk"
 }
