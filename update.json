@@ -1,7 +1,7 @@
 {
-  "versionCode": 650,
-  "version": "6.5",
-  "date": "2026-12-25 08:07",
-  "changelog": "• أطفال منفصل وواضح: فيديوهات جاهزة ظاهرة (50) + قرآن أطفال + أغاني أطفال + تعلّم أطفال\n• أقسام أطفال: ألعاب وقصص وتلوين وحروف وأرقام وألوان وصلاة ووضوء ودعاء\n• قسم مستقل جديد: قرآن وأذكار من زر المزيد فوق — محدّث في إصدار 2026 مع تواريخ التسجيل الحقيقية بصراحة (أذكار المساء أرشيف 2013، وقرآن/صباح ماهر تاريخ تسجيلهما غير مؤكد، لا ادعاء تسجيلات 2026)\n• مشاهدة داخل التطبيق + تنزيل باسم الفيديو/السورة مع تتبع الحالة والرفض والسبب؛ يوتيوب الرسمي محمي فلا يُنسخ MP4، وسور MP3 المباشرة تُنزَّل باسمها وتعمل بدون نت\n• معاينة البطل باقية: قناة 15 ثانية، انتظار 5 ثوانٍ، قناة ثانية وتكرار\n• باقي كل شيء: 129 قناة تأخير منخفض، قنوات أطفال حسب الدولة، PIN وكلمة مرور أهل اختيارية، QR، ساعة 12\n• Kids separated & clear: ready videos visible (50) + Kids Quran + Kids songs + Kids learning\n• Kids categories: games, stories, coloring, letters, numbers, colors, prayer & wudu, dua\n• New separate Quran & Azkar section from top More — updated in the 2026 release with honest recording dates (evening azkar 2013 archive; Maher Quran/morning dates unverified, no fake 2026 recordings)\n• Watch in app + download named by video/surah with tracking; official YouTube protected (no MP4 rip), direct surah MP3 downloads by name and works offline\n• Hero preview kept: 15s channel, 5s wait, next channel, repeat",
-  "apkUrl": "https://muse.ai/files/1470287939509750/1857301388710189/9ium5cta5040sk33hpsnt492/Tabae-v6.5.apk"
+  "versionCode": 680,
+  "version": "6.8",
+  "date": "2026-12-25 08:49",
+  "changelog": "• إصلاح الشاشة الرئيسية: شريط علوي أرتب بدون زحمة، بطل وبطاقات أنظف\n• إصلاح زر عرض الكل: صار زراً واضحاً بعدد القنوات ويوصله الريموت من البطل وكل صف\n• تدقيق كل الأزرار والصفحات: إصلاح المفضلة/الرياضة/الأطفال من الإعدادات، تنقل المزيد والأطفال والإعدادات، والإعدادات تحفظ مكانك\n• 🆕 50 ميزة جديدة (المزيد ← 50 ميزة جديدة): كل قنوات الإمارات/سوريا/تركيا، المفضلة، تابع المشاهدة، أخبار، رياضة، راديو، أطفال، قرآن وأذكار، MBC، الشارقة، ديني، موسيقى، عامة، تشغيل سما دبي/MBC1/الجزيرة/سبيستون/TRT1، بحث، بحث صوتي، دليل، تذكير، طقس، صلاة، عناوين، سرعة، إصلاح، أمان، توفير بيانات، ليلي، سينما، توهّج، شاشة توقف، ترجمة، حماية شاشة، صوت نقر، جودة، حجم، مظهر، خلفية، لغة، نوم، ملف عائلة، وضع، مسح أخيرة، مسح بحث، نسخ آمن، نقاط\n• سما دبي باقية كما هي\n• Neat home, working View-all with counts + remote focus, every-button audit, 50 new features, Sama kept",
+  "apkUrl": "https://muse.ai/files/1470287939509750/1148709404440551/5cwgl5ei3n33wf47ttj2vsqc/Tabae-v6.8.apk"
 }
