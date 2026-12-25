@@ -1,7 +1,7 @@
 {
-  "versionCode": 499,
-  "version": "4.9.9 beta",
-  "date": "2026-12-25 03:51",
-  "changelog": "• 4.9.9 beta: حُذفت المكالمات وAgora نهائياً — تطبيق صغير خفيف يثبّت بسهولة\\n• 24 قناة + سما دبي (Dubai+)، مقدمة 3 دقائق، قفل PIN، علم صحيح، تنبيه تحديث لا يطردك\\n• 4.9.9 beta: calls/Agora removed completely — small light APK that installs easily; 24 UAE channels + Sama Dubai (Dubai+), intro 3 min, PIN, flag, update alert fixed",
-  "apkUrl": "https://muse.ai/files/1470287939509750/1718265263021316/jh6vjqxkwyjmcjtn3wetak07/Tabae-v4.9.9-beta.apk"
+  "versionCode": 500,
+  "version": "5.0 beta",
+  "date": "2026-12-25 04:23",
+  "changelog": "• 5.0 beta: إصلاح الانهيار والطرد على أندرويد 11 — قراءة الشعارات والطقس والنسخ الاحتياطي يدوياً بدون readAllBytes (API 33)\n• 24 قناة + سما دبي (Dubai+)، مقدمة 3 دقائق، قفل PIN، علم صحيح، تنبيه تحديث لا يطردك، بدون مكالمات\n• 5.0 beta: fixed Android 11 crash/kick-out — logos/weather/backup now read with manual buffer, no API 33 readAllBytes; 24 UAE channels + Sama Dubai (Dubai+), intro 3 min, PIN, flag, update alert fixed, no calls",
+  "apkUrl": "https://muse.ai/files/1470287939509750/2078092589513498/f1fuirad3fyqlcrxs9zqoa4v/Tabae-v5.0-beta.apk"
 }
