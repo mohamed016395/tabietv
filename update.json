@@ -1,7 +1,7 @@
 {
-  "versionCode": 610,
-  "version": "6.1 Max",
-  "date": "2026-12-25 07:03",
-  "changelog": "• واجهة فخمة نظيفة بدون تداخل مثل الصورة: قائمة جانبية مضغوطة كاملة، بطل صغير بأفق دبي والجزيرة، القنوات ظاهرة من أول شاشة\n• كل زر يعمل بالريموت: قائمة/بحث/شاهد الآن/مفضلة/دول الإمارات-سوريا-تركيا/قنوات/أذكار/قرآن/أطفال/بدون إنترنت\n• خلفية كحلي وذهبي هادئة بدل الأزرق الصارخ، بطاقات قنوات أصغر وأوضح\n• باقي كل شيء: 129 قناة تأخير منخفض، تتبع التنزيلات (تم/مرفوض/السبب)، PIN وقفل اختياري، أذكار/قرآن ماهر، QR، ساعة 12\n• Clean luxury UI with no overlap like the preview: compact full sidebar, small Dubai-skyline Al Jazeera hero, channels visible on first screen\n• Every button works with the remote; calm navy/gold background; smaller clear channel cards\n• Everything else kept: 129 low-latency channels, download tracking, PIN, azkar/Quran, QR",
-  "apkUrl": "https://muse.ai/files/1470287939509750/1865735164551820/ewfry0iz9o0ltzpdxqovojct/Tabae-v6.1-max.apk"
+  "versionCode": 620,
+  "version": "6.2 Max",
+  "date": "2026-12-25 07:32",
+  "changelog": "• واجهة نظيفة على طراز شاهد للقنوات فقط: بطل MBC 1 مساء دبي بأفق دبي ولون أخضر مزرق، صفوف قنوات الإمارات/سوريا/تركيا\n• زر «المزيد» في الأعلى يفتح لوحة ملونة: أذكار / القرآن الكريم / أطفال / بدون إنترنت (بدون أزرار سفلية)\n• صفحة أطفال جديدة بأسلوب نور: تعلّم واستمتع + بطاقات أذكار/قرآن/أطفال/بدون إنترنت + QR + تنزيلات + تتبع، وزر رجوع يعمل\n• باقي كل شيء: 129 قناة تأخير منخفض، تتبع التنزيلات، PIN وقفل اختياري، أذكار/قرآن ماهر، ساعة 12\n• Clean Shahid-style channels-only UI: MBC 1 Dubai Evening hero, teal accent, UAE/Syria/Turkey channel rows\n• Top More button opens colorful Azkar/Quran/Kids/Offline panel\n• New Noor-style Kids page: Learn & enjoy + colorful cards + QR/downloads/tracking, working Back\n• Everything else kept: 129 low-latency channels, download tracking, PIN, azkar/Quran, QR",
+  "apkUrl": "https://muse.ai/files/1470287939509750/1654069855968630/ruv7vvxf8cbmofqxdux8yzwt/Tabae-v6.2-max.apk"
 }
