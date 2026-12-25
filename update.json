@@ -1,7 +1,7 @@
 {
-  "versionCode": 692,
-  "version": "6.9.2",
-  "date": "2026-12-25 09:14",
-  "changelog": "• إصلاح قصّ الشاشة كاملة: كل الواجهة داخل إطار آمن 76dp فلا يُقصّ زر الإعدادات ولا الشعار\n• باقي كل شيء كما في 6.9.1: 128 قناة، علم سوريا الجديد، بدون سما/بريميوم/جرس\n• Full-screen fit: whole UI inside a 76dp safe frame, Settings and logo no longer cut off",
-  "apkUrl": "https://muse.ai/files/1470287939509750/1542596254446793/ibbhi2kg53yrljl38kg1nqq9/Tabae-v6.9.2.apk"
+  "versionCode": 694,
+  "version": "6.9.4",
+  "date": "2026-12-25 09:28",
+  "changelog": "• جديد: زر 📐 مقاسات في الإعدادات — يدخلك الصفحة الرئيسية وبأسهم في الزوايا الأربع تختار مقاس شاشتك بنفسك بالريموت ويُحفظ\n• الواجهة كما هي بدون أي تغيير، والمقاس الافتراضي نفس مقاس 6.9.3\n• New: 📐 Screen size (مقاسات) in Settings — Home calibration with arrows in the 4 corners, adjust with remote, saved. UI unchanged",
+  "apkUrl": "https://muse.ai/files/1470287939509750/1914393083345752/oeeehbepfva2yykunr7hd9da/Tabae-v6.9.4.apk"
 }
