@@ -1,7 +1,7 @@
 {
-  "versionCode": 620,
-  "version": "6.2 Max",
-  "date": "2026-12-25 07:32",
-  "changelog": "• واجهة نظيفة على طراز شاهد للقنوات فقط: بطل MBC 1 مساء دبي بأفق دبي ولون أخضر مزرق، صفوف قنوات الإمارات/سوريا/تركيا\n• زر «المزيد» في الأعلى يفتح لوحة ملونة: أذكار / القرآن الكريم / أطفال / بدون إنترنت (بدون أزرار سفلية)\n• صفحة أطفال جديدة بأسلوب نور: تعلّم واستمتع + بطاقات أذكار/قرآن/أطفال/بدون إنترنت + QR + تنزيلات + تتبع، وزر رجوع يعمل\n• باقي كل شيء: 129 قناة تأخير منخفض، تتبع التنزيلات، PIN وقفل اختياري، أذكار/قرآن ماهر، ساعة 12\n• Clean Shahid-style channels-only UI: MBC 1 Dubai Evening hero, teal accent, UAE/Syria/Turkey channel rows\n• Top More button opens colorful Azkar/Quran/Kids/Offline panel\n• New Noor-style Kids page: Learn & enjoy + colorful cards + QR/downloads/tracking, working Back\n• Everything else kept: 129 low-latency channels, download tracking, PIN, azkar/Quran, QR",
-  "apkUrl": "https://muse.ai/files/1470287939509750/1654069855968630/ruv7vvxf8cbmofqxdux8yzwt/Tabae-v6.2-max.apk"
+  "versionCode": 630,
+  "version": "6.3 Max",
+  "date": "2026-12-25 07:40",
+  "changelog": "• الرئيسية مثل صورتك بالضبط: شريط علوي (الرئيسية/القنوات/البث المباشر/المفضلة/الإمارات/سوريا/تركيا/المزيد) + بطل ام بي سي 1 مساء دبي + صفوف قنوات الإمارات وسوريا وتركيا، بدون قائمة جانبية وبدون تداخل\n• صفحة أطفال مثل صورتك: تابع للأطفال المسلمين + تعلّم واستمتع + تصفح الأقسام (أذكار/القرآن/أطفال/بدون إنترنت) + متابعة الاستماع + رجوع/OK/القائمة الرئيسية\n• كلمة مرور أهل اختيارية للخروج من صفحة الأطفال (معطّلة افتراضياً) — زر في أسفل صفحة الأطفال وآخر الإعدادات\n• باقي كل شيء: 129 قناة تأخير منخفض، تتبع التنزيلات، PIN وقفل فيديوهات اختياري، أذكار/قرآن ماهر، QR، ساعة 12\n• Home exactly like your image: top nav + MBC 1 Dubai Evening hero + UAE/Syria/Turkey rows, no sidebar, no overlap\n• Kids page like your image: Learn & enjoy + sections + continue listening + Back/OK/Main menu\n• Optional parent password to exit Kids (off by default)\n• Everything else kept: 129 low-latency channels, download tracking, PIN, azkar/Quran, QR",
+  "apkUrl": "https://muse.ai/files/1470287939509750/1485369040386744/57m6p7l4p7udk4by48uf5j7o/Tabae-v6.3-max.apk"
 }
