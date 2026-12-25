@@ -1,7 +1,7 @@
 {
-  "versionCode": 694,
-  "version": "6.9.4",
-  "date": "2026-12-25 09:28",
-  "changelog": "• جديد: زر 📐 مقاسات في الإعدادات — يدخلك الصفحة الرئيسية وبأسهم في الزوايا الأربع تختار مقاس شاشتك بنفسك بالريموت ويُحفظ\n• الواجهة كما هي بدون أي تغيير، والمقاس الافتراضي نفس مقاس 6.9.3\n• New: 📐 Screen size (مقاسات) in Settings — Home calibration with arrows in the 4 corners, adjust with remote, saved. UI unchanged",
-  "apkUrl": "https://tabietv-download.vercel.app/Tabae-v6.9.4.apk"
+  "versionCode": 700,
+  "version": "7.0",
+  "date": "2026-12-25 21:06",
+  "changelog": "• 🌍 9 دول جديدة: أمريكا 33، كوريا 13، اليابان والأنمي 9، إيطاليا 20، فرنسا 18، المغرب 6، البرازيل 18، البحرين 5، الكويت 3\n• قنوات أكثر: الإمارات 46، سوريا 11، تركيا 90 — المجموع 272 قناة\n• 🎛 اهوس أي زر في المشغّل: إيقاف ⏸ قدام 10 ⏩ ورا 10 ⏪ الترجمة 💬 (عربي/إنجليزي/إيقاف)\n• New: 9 countries (USA/Korea/Japan&Anime/Italy/France/Morocco/Brazil/Bahrain/Kuwait), 272 channels, player controls + subtitles",
+  "apkUrl": "https://tabaetv.vercel.app/a.apk"
 }
