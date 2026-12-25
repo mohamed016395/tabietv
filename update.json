@@ -1,7 +1,7 @@
 {
-  "versionCode": 560,
-  "version": "5.6",
-  "date": "2026-12-25 05:21",
-  "changelog": "• إصلاح وناسة (MBC Mood) والعربية والعربية بزنس وسكاي نيوز، وإضافة الجزيرة والحدث والجزيرة مباشر وسبيستون وقنوات أخبار جديدة — 34 قناة مفحوصة\n• سما دبي تعمل داخل التطبيق عبر صفحة Dubai+ الرسمية\n• إزالة التقديم/الترجيع من القنوات المباشرة، إصلاح التهنيق، لوحة PIN أرقام فقط كاملة وأكثر أماناً\n• أطفال: الصق رابطاً أو امسح QR من الهاتف ونزّل فيديو/أغنية بلا حد للعدد، معلومات وجودة، تحكم بالمنزّل تقديم/ترجيع/إيقاف/سرعة\n• أذكار الصباح والمساء وقرآن طويل بصوت ماهر المعيقلي، مواقيت صلاة، أخبار، تعلّم وقصص وتلوين، سينما وتوهّج، بحث ذكي وتوصيات، ريموت QR، مزامنة مفضلة\n• واجهة احترافية، ساعة 12 ساعة ص/م، بدون اسم شخصي وبدون Beta\n• Fixed Wanasah (MBC Mood), Al Arabiya, Business, Sky News; added Al Jazeera, Al Hadath, Mubasher, Spacetoon + more — 34 channels verified\n• Sama Dubai inside app via official Dubai+ page; live seek removed; hang fixed; PIN numbers-only secure keypad\n• Kids/QR phone download video/song unlimited, info+quality, downloaded seek/pause/speed controls\n• Maher Al Muaiqly azkar + long Quran, prayer times, news, learning/stories/coloring, cinema/glow, smart search, QR remote, favorites sync\n• Professional UI, 12-hour clock, no personal name, no Beta",
-  "apkUrl": "https://muse.ai/files/1470287939509750/1631765938718951/g7p2ai13jjqqycyhkh5r3krz/Tabae-v5.6.apk"
+  "versionCode": 570,
+  "version": "5.7",
+  "date": "2026-12-25 05:47",
+  "changelog": "• بث أسرع بتأخير أقل: مشغّل مباشر بمخزن صغير وهدف 3 ثوانٍ، ورجوع تلقائي للمشغّل الأصلي عند الفشل\n• دول جديدة: سوريا (10 قنوات شغالة مفحوصة) وتركيا (81) + إمارات إضافية — الإجمالي 129 قناة، كلها مفحوصة بالمقطع\n• سما دبي عبر صفحة Dubai+ الرسمية الصحيحة (لا بث مباشر قانوني)\n• أذكار الصباح صوت فقط بصوت ماهر المعيقلي، وقرآن مجوّد حديث من mp3quran\n• أطفال: 100 فيديو عربي/إنجليزي (مس ريتشل، بيبي شارك، تعليم، أغاني) للمشاهدة + 28 قابلاً للتنزيل بدون إنترنت، فلاتر لغة ونوع\n• إصلاح QR الهاتف: الصق رابط يوتيوب من الهاتف، و«لا إنترنت» طبيعي لأن الصفحة من التلفزيون\n• Lower-delay live (3s target, small buffer, auto fallback)\n• Syria 10 + Turkey 81 + more UAE = 129 segment-tested channels\n• Maher morning azkar audio-only + modern Mojawwad Quran; kids 100 ar/en watch + 28 offline downloads with filters; QR phone paste fixed; Sama Dubai via correct official Dubai+ page",
+  "apkUrl": "https://muse.ai/files/1470287939509750/2017096965933412/jq0c8urnyy67ia1yhzuet7is/Tabae-v5.7.apk"
 }
