@@ -1,7 +1,7 @@
 {
-  "versionCode": 701,
-  "version": "7.0.1",
-  "date": "2026-12-25 21:46",
-  "changelog": "• 🛠 إصلاح عطل: التطبيق كان يطيح أحياناً لما تطلع رسالة التحديث — صار ما يطيح أبداً\n• كل شيء ثاني كما هو: 272 قناة، 12 دولة، تحكم المشغّل والترجمة\n• Fix: crash when update dialog appeared on a closed screen; everything else unchanged (272 channels, 12 countries, player controls + subtitles)",
+  "versionCode": 702,
+  "version": "7.0.2",
+  "date": "2026-12-25 21:56",
+  "changelog": "• 🛠 إصلاح التحديث داخل التطبيق: ما عاد يقول «توقيع غير مطابق» بالغلط\n• إذا إذن «تثبيت التطبيقات» مقفل، التطبيق يرشدك تفعّله لتــــــــابع\n• كل شيء ثاني كما هو: 272 قناة، 12 دولة، تحكم المشغّل والترجمة\n• Fix: in-app update no longer falsely reports signature mismatch; guides you to allow installs for Tabae if that permission is off. Everything else unchanged.",
   "apkUrl": "https://tabaetv.vercel.app/a.apk"
 }
