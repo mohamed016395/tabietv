@@ -1,7 +1,7 @@
 {
-  "versionCode": 702,
-  "version": "7.0.2",
-  "date": "2026-12-25 21:56",
-  "changelog": "• 🛠 إصلاح التحديث داخل التطبيق: ما عاد يقول «توقيع غير مطابق» بالغلط\n• إذا إذن «تثبيت التطبيقات» مقفل، التطبيق يرشدك تفعّله لتــــــــابع\n• كل شيء ثاني كما هو: 272 قناة، 12 دولة، تحكم المشغّل والترجمة\n• Fix: in-app update no longer falsely reports signature mismatch; guides you to allow installs for Tabae if that permission is off. Everything else unchanged.",
+  "versionCode": 700,
+  "version": "7.0",
+  "date": "2026-12-25 22:01",
+  "changelog": "• مؤقتاً: إيقاف تنبيه التحديث حتى تثبيت الإصلاح يدوياً من tabaetv.vercel.app/a.apk",
   "apkUrl": "https://tabaetv.vercel.app/a.apk"
 }
