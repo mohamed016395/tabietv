@@ -1,7 +1,7 @@
 {
-  "versionCode": 690,
-  "version": "6.9",
-  "date": "2026-12-25 08:57",
-  "changelog": "• إصلاح قصّ الشاشة من اليسار: هامش أمان حول الشاشة كلها\n• التاريخ والساعة كاملين بدون قصّ\n• حذف قناة سما دبي من التطبيق نهائياً\n• حذف زر بريميوم وزر الجرس من الشريط العلوي\n• علم سوريا الجديد (أخضر/أبيض/أسود وثلاث نجوم حمراء) بدل العلم القديم\n• واجهة أنظف وأحلى ومساحات أرتب\n• باقي كل شيء: 128 قناة (إمارات 37/سوريا 10/تركيا 81)، معاينة البطل 15/5، أطفال قنوات فقط، قرآن وأذكار، 60+50 ميزة، أمان عالٍ، PIN، ساعة 12\n• Fixed left cut-off (safe margin), full date/clock, Sama Dubai removed, Premium & bell removed, new Syria flag, nicer UI, 128 channels kept",
-  "apkUrl": "https://muse.ai/files/1470287939509750/2276146633298106/vsu94593xvf2jkd1ypgart5x/Tabae-v6.9.apk"
+  "versionCode": 691,
+  "version": "6.9.1",
+  "date": "2026-12-25 09:08",
+  "changelog": "• إصلاح قصّ زر الإعدادات من اليسار: الشريط العلوي أضيق (ساعة/أزرار أصغر) وهامش أمان أكبر 42dp\n• باقي كل شيء كما في 6.9: 128 قناة، علم سوريا الجديد، بدون سما/بريميوم/جرس\n• Fixed Settings button cut off on left: narrower top bar + bigger safe margin",
+  "apkUrl": "https://muse.ai/files/1470287939509750/2158273888129153/gsfh30rg5kmltk3q7agfzn89/Tabae-v6.9.1.apk"
 }
