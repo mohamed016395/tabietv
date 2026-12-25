@@ -1,7 +1,7 @@
 {
-  "versionCode": 500,
-  "version": "5.0 beta",
-  "date": "2026-12-25 04:23",
-  "changelog": "• 5.0 beta: إصلاح الانهيار والطرد على أندرويد 11 — قراءة الشعارات والطقس والنسخ الاحتياطي يدوياً بدون readAllBytes (API 33)\n• 24 قناة + سما دبي (Dubai+)، مقدمة 3 دقائق، قفل PIN، علم صحيح، تنبيه تحديث لا يطردك، بدون مكالمات\n• 5.0 beta: fixed Android 11 crash/kick-out — logos/weather/backup now read with manual buffer, no API 33 readAllBytes; 24 UAE channels + Sama Dubai (Dubai+), intro 3 min, PIN, flag, update alert fixed, no calls",
-  "apkUrl": "https://muse.ai/files/1470287939509750/2078092589513498/f1fuirad3fyqlcrxs9zqoa4v/Tabae-v5.0-beta.apk"
+  "versionCode": 550,
+  "version": "5.5",
+  "date": "2026-12-25 04:45",
+  "changelog": "• الإصدار النهائي 5.5 — خرج التطبيق من Beta 🎉\n• جاهز للنشر العام: حُذف الاسم الشخصي والملف الشخصي وكل ما يخص صاحب التطبيق\n• حُذفت سما دبي من القنوات والإعدادات (لا بث مباشر قانوني متاح)\n• فُحصت كل القنوات: 24 قناة إماراتية تعمل (MBC والشارقة وعجمان والأخبار والإذاعات)\n• المشغّل: إيقاف/تشغيل، رجوع وتقديم 10/30/60/300 ثانية، زر شاهد مباشرة LIVE\n• وضع الأطفال: تنزيل فيديوهات عائلية ومشاهدتها بدون إنترنت\n• الساعة 12 ساعة مع ص/م، مقدمة 3 دقائق، قفل PIN، علم الإمارات صحيح، تنبيه تحديث لا يطردك، بدون مكالمات\n• Final 5.5 — out of Beta 🎉 Public-ready: personal name/profile removed\n• Sama Dubai removed (no legal direct stream)\n• Every channel tested: 24 working UAE channels\n• Player: pause, back/forward 10/30/60/300s, Watch Live\n• Kids: download family videos, watch offline with no network\n• 12-hour clock AM/PM (ص/م), intro 3 min, PIN, flag, update alert fixed, no calls",
+  "apkUrl": "https://muse.ai/files/1470287939509750/1838856110707229/blp4ro93j9o8wb6a71i5po4p/Tabae-v5.5.apk"
 }
