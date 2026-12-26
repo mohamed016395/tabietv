@@ -1,7 +1,7 @@
 {
-  "versionCode": 1002,
-  "version": "10.2",
-  "date": "2026-12-26 07:52",
-  "changelog": "• 📱 ريموت الهاتف: انسخ QR من الإعدادات وتحكم في تابع من هاتفك\n• 🎙 زر مايك استرو في ريموت الهاتف\n• 🔐 خيار رقم سري مع كل عملية تحكم",
-  "apkUrl": "https://tabaetv.vercel.app/a.apk"
+  "versionCode": 1003,
+  "version": "10.3",
+  "date": "2026-12-26 18:45",
+  "changelog": "• 🔧 إصلاح تنزيل التحديث: رابط شغال وروابط بديلة تلقائية\n• 📱 ريموت الهاتف من الإعدادات ← القفل والأمان",
+  "apkUrl": "https://tabietv-download.vercel.app/Tabae.apk"
 }
