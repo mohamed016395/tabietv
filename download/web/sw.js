@@ -1,5 +1,5 @@
 // تــــــــابع web PWA service worker: caches the app shell only, never live streams.
-const CACHE = "tabie-web-v1";
+const CACHE = "tabie-web-v107";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "astro.jpg"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
