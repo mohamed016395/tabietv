@@ -1,7 +1,7 @@
 {
-  "versionCode": 1010,
-  "version": "10.10",
-  "date": "2026-12-27 05:00",
-  "changelog": "• 📱 نسخة هاتف خاصة بحزمة منفصلة عشان تتثبت بدون تعارض مع نسخة التلفزيون\n• إصلاح تثبيت الهاتف «التطبيق ليس مثبتاً»",
-  "apkUrl": "https://apps-uae.vercel.app/Tabae-v10.10-phone.apk"
+  "versionCode": 1011,
+  "version": "10.11",
+  "date": "2026-12-27",
+  "changelog": "• 📱 إصلاح تثبيت سامسونج: بدون إذن تثبيت التطبيقات عشان ما يوقفها Play Protect\n• سامسونج: أوقف Auto Blocker مؤقتاً من الإعدادات ← الأمان والخصوصية ثم ثبّت",
+  "apkUrl": "https://apps-uae.vercel.app/Tabae-v10.11-phone.apk"
 }
