@@ -48,7 +48,7 @@ main{margin-right:64px;padding:18px 34px 90px}
 <button class="f" data-page="settings">⚙️<label>الإعدادات</label></button>
 </nav>
 <main>
-<div class="top"><div class="logo">تــــــــابع<small>شاهد بلا حدود</small></div>
+<div class="top"><div class="logo">تــــــــابع<small><span id="editionLbl">نسخة الويب</span> • شاهد بلا حدود</small></div>
 <button id="astroBtn" class="f">⭐ استرو Astro</button>
 <div class="clock"><span id="clockTxt"></span><i>🕐</i></div></div>
 
@@ -66,10 +66,10 @@ main{margin-right:64px;padding:18px 34px 90px}
 <button class="setcard f" onclick="showPage('quran')"><span>🕌</span>القرآن والأذكار</button>
 <button class="setcard f" onclick="showPage('kids')"><span>🧸</span>إعدادات الأطفال</button>
 <button class="setcard f" onclick="alert('الترجمة: إذا القناة تدعم الترجمة تظهر، وإذا ما تدعم ما تظهر')"><span>💬</span>ترجمة القناة</button>
-<button class="setcard f" onclick="alert('تــــــــابع 10.8 — قنوات مجانية قانونية فقط')"><span>ℹ️</span>عن التطبيق</button>
+<button class="setcard f" onclick="alert('تــــــــابع 10.8 — '+(window.TABIE_EDITION||'نسخة الويب')+' — قنوات مجانية قانونية فقط')"><span>ℹ️</span>عن التطبيق</button>
 </div></section>
 </main>
-<div class="bottom"><span>OK اختيار • الأسهم للتنقل • رجوع</span><span>الإصدار 10.8</span></div>
+<div class="bottom"><span>OK اختيار • الأسهم للتنقل • رجوع</span><span id="verLbl">الإصدار 10.8 • نسخة الويب</span></div>
 
 <div id="astroBar"><img src="astro.jpg" alt="استرو"><input id="astroIn" placeholder="قول: شغّل MBC1 أو افتح الإعدادات وكبّر الحجم"><button class="f" id="micBtn">🎤</button><button class="f" id="astroGo">نفّذ</button><div id="astroReply">أنا استرو ⭐ أساعدك في التطبيق بس</div></div>
 
@@ -145,7 +145,28 @@ $('introV').addEventListener('ended',()=>$('intro').style.display='none');
 $('intro').onclick=()=>$('intro').style.display='none';
 setTimeout(()=>$('intro').style.display='none',7000);
 focusFirst();
-</script><style>
+</script>
+<script>
+// Edition label: EXE launcher passes ?app=exe; old EXE opens Edge/Chrome --app mode (standalone on Windows); Electron zip loads via file:.
+(function(){
+ var q=new URLSearchParams(location.search);
+ var param=(q.get('app')||q.get('source')||'').toLowerCase();
+ var appMode=false;
+ try{appMode=matchMedia('(display-mode: standalone)').matches||matchMedia('(display-mode: minimal-ui)').matches}catch(e){}
+ var isExe=param=='exe'||param=='laptop'||param=='windows'||location.protocol=='file:'||(appMode&&/Windows/i.test(navigator.userAgent));
+ try{
+  if(isExe)localStorage.setItem('tabie_edition','exe');
+  else if(param=='web')localStorage.removeItem('tabie_edition');
+  else if(appMode&&localStorage.getItem('tabie_edition')=='exe')isExe=true;
+ }catch(e){}
+ window.TABIE_EDITION=isExe?'نسخة اللابتوب (EXE)':'نسخة الويب';
+ var a=document.getElementById('editionLbl'),b=document.getElementById('verLbl');
+ if(a)a.textContent=window.TABIE_EDITION;
+ if(b)b.textContent='الإصدار 10.8 • '+window.TABIE_EDITION;
+ document.title='تــــــــابع — '+window.TABIE_EDITION;
+})();
+</script>
+<style>
 #updBox{position:fixed;inset:0;background:rgba(2,6,20,.72);z-index:300;display:none;align-items:center;justify-content:center;padding:20px}
 #updBox.on{display:flex}
 #updCard{max-width:560px;width:100%;background:linear-gradient(180deg,#0d2154,#071539);border:1.5px solid var(--gold);border-radius:24px;padding:28px;box-shadow:0 0 44px rgba(232,194,122,.45);text-align:center}
