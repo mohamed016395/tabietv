@@ -66,10 +66,10 @@ main{margin-right:64px;padding:18px 34px 90px}
 <button class="setcard f" onclick="showPage('quran')"><span>🕌</span>القرآن والأذكار</button>
 <button class="setcard f" onclick="showPage('kids')"><span>🧸</span>إعدادات الأطفال</button>
 <button class="setcard f" onclick="alert('الترجمة: إذا القناة تدعم الترجمة تظهر، وإذا ما تدعم ما تظهر')"><span>💬</span>ترجمة القناة</button>
-<button class="setcard f" onclick="alert('تــــــــابع 10.7 — قنوات مجانية قانونية فقط')"><span>ℹ️</span>عن التطبيق</button>
+<button class="setcard f" onclick="alert('تــــــــابع 10.8 — قنوات مجانية قانونية فقط')"><span>ℹ️</span>عن التطبيق</button>
 </div></section>
 </main>
-<div class="bottom"><span>OK اختيار • الأسهم للتنقل • رجوع</span><span>الإصدار 10.7</span></div>
+<div class="bottom"><span>OK اختيار • الأسهم للتنقل • رجوع</span><span>الإصدار 10.8</span></div>
 
 <div id="astroBar"><img src="astro.jpg" alt="استرو"><input id="astroIn" placeholder="قول: شغّل MBC1 أو افتح الإعدادات وكبّر الحجم"><button class="f" id="micBtn">🎤</button><button class="f" id="astroGo">نفّذ</button><div id="astroReply">أنا استرو ⭐ أساعدك في التطبيق بس</div></div>
 
@@ -145,4 +145,56 @@ $('introV').addEventListener('ended',()=>$('intro').style.display='none');
 $('intro').onclick=()=>$('intro').style.display='none';
 setTimeout(()=>$('intro').style.display='none',7000);
 focusFirst();
-</script></body></html>
+</script><style>
+#updBox{position:fixed;inset:0;background:rgba(2,6,20,.72);z-index:300;display:none;align-items:center;justify-content:center;padding:20px}
+#updBox.on{display:flex}
+#updCard{max-width:560px;width:100%;background:linear-gradient(180deg,#0d2154,#071539);border:1.5px solid var(--gold);border-radius:24px;padding:28px;box-shadow:0 0 44px rgba(232,194,122,.45);text-align:center}
+#updCard h2{margin:6px 0;color:var(--gold);font-size:30px}
+#updLog{white-space:pre-line;text-align:right;line-height:1.9;color:var(--mut);background:rgba(255,255,255,.05);border-radius:14px;padding:14px 18px;margin:16px 0;max-height:38vh;overflow:auto}
+#updCard .row2{display:flex;gap:12px;justify-content:center}
+#updNow{background:linear-gradient(180deg,#f6dd9f,#c99b4a);color:#1a1400;border-radius:999px;padding:13px 38px;font-weight:900;font-size:19px}
+#updLater{border:1.5px solid var(--gold);color:var(--gold);border-radius:999px;padding:13px 30px;font-weight:800}
+</style>
+<div id="updBox" role="alertdialog" aria-label="تحديث جديد"><div id="updCard">
+<div style="font-size:46px">🔔</div><h2>تحديث جديد وصل!</h2>
+<div id="updVer" style="font-weight:800"></div><div id="updLog"></div>
+<div class="row2"><button id="updNow" class="f">⬇ تحديث الآن</button><button id="updLater" class="f">لاحقاً</button></div>
+</div></div>
+<script>
+// تــــــــابع laptop/web update alert: same update.json the TV uses.
+(function(){
+var LOCAL_CODE=1008, LOCAL_VER='10.8', dismissed=0, shownCode=0;
+var URLS=['https://raw.githubusercontent.com/mohamed016395/tabietv/main/update.json',
+'https://apps-uae.vercel.app/update.json','https://tabietv-download.vercel.app/update.json'];
+function beep(){try{var a=new(window.AudioContext||window.webkitAudioContext)(),o=a.createOscillator(),g=a.createGain();o.connect(g);g.connect(a.destination);o.frequency.value=880;g.gain.setValueAtTime(.15,a.currentTime);g.gain.exponentialRampToValueAtTime(.001,a.currentTime+.6);o.start();o.stop(a.currentTime+.6)}catch(e){}}
+function show(d){
+ shownCode=d.versionCode;
+ document.getElementById('updVer').textContent='الإصدار '+d.version+(d.date?' • '+d.date:'')+'  (عندك '+LOCAL_VER+')';
+ document.getElementById('updLog').textContent=d.changelog||'';
+ document.getElementById('updBox').classList.add('on'); beep();
+ var b=document.getElementById('updNow'); if(b)b.focus();
+}
+function check(){
+ var test=/[?&]updateTest=1/.test(location.search);
+ var i=0;
+ (function next(){
+  if(i>=URLS.length){if(test)show({versionCode:LOCAL_CODE+1,version:'تجريبي',date:'',changelog:'• هذا تنبيه تجريبي للتأكد أن تنبيه التحديث يعمل'});return}
+  fetch(URLS[i++]+'?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+   if(d&&d.versionCode>LOCAL_CODE&&d.versionCode!==dismissed&&d.versionCode!==shownCode)show(d);
+   else if(test&&!shownCode)show({versionCode:LOCAL_CODE+1,version:'تجريبي',date:'',changelog:'• هذا تنبيه تجريبي للتأكد أن تنبيه التحديث يعمل'});
+  }).catch(next);
+ })();
+}
+document.getElementById('updLater').onclick=function(){dismissed=shownCode;document.getElementById('updBox').classList.remove('on')};
+document.getElementById('updNow').onclick=function(){
+ var done=function(){location.href=location.pathname+'?v='+Date.now()};
+ try{
+  var jobs=[];
+  if(window.caches)caches.keys().then(function(ks){return Promise.all(ks.map(function(k){return caches.delete(k)}))}).then(done,done);
+  else done();
+ }catch(e){done()}
+};
+setTimeout(check,2500); setInterval(check,60000);
+})();
+</script>
+</body></html>
