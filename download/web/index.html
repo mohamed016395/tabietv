@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>تــــــــابع</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js"></script>
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>تــــــــابع — نسخة اللابتوب</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js"></script>
 <style>
 :root{--gold:#e8c27a;--gold2:#b98a3e;--txt:#fff;--mut:#b8c0d8;--scale:1}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,sans-serif;color:var(--txt);background:linear-gradient(180deg,#061233,#0b1d4a);min-height:100vh;font-size:calc(16px*var(--scale));overflow-x:hidden}
@@ -48,8 +48,8 @@ main{margin-right:64px;padding:18px 34px 90px}
 <button class="f" data-page="settings">⚙️<label>الإعدادات</label></button>
 </nav>
 <main>
-<div class="top"><div class="logo">تــــــــابع<small><span id="editionLbl">نسخة الويب</span> • شاهد بلا حدود</small></div>
-<button id="astroBtn" class="f">⭐ استرو Astro</button>
+<div class="top"><div class="logo">تــــــــابع<small><span id="editionLbl">نسخة اللابتوب</span> • شاهد بلا حدود</small></div>
+<button id="astroBtn" class="f">⭐ استرو Astro</button><button id="installBtn" class="f" style="display:none;border:1.5px solid var(--gold);border-radius:999px;padding:10px 22px;font-weight:900;color:#1a1400;background:linear-gradient(180deg,#f6dd9f,#c99b4a)">⬇ تثبيت نسخة اللابتوب</button>
 <div class="clock"><span id="clockTxt"></span><i>🕐</i></div></div>
 
 <section class="page on" id="page-home">
@@ -66,10 +66,10 @@ main{margin-right:64px;padding:18px 34px 90px}
 <button class="setcard f" onclick="showPage('quran')"><span>🕌</span>القرآن والأذكار</button>
 <button class="setcard f" onclick="showPage('kids')"><span>🧸</span>إعدادات الأطفال</button>
 <button class="setcard f" onclick="alert('الترجمة: إذا القناة تدعم الترجمة تظهر، وإذا ما تدعم ما تظهر')"><span>💬</span>ترجمة القناة</button>
-<button class="setcard f" onclick="alert('تــــــــابع 10.8 — '+(window.TABIE_EDITION||'نسخة الويب')+' — قنوات مجانية قانونية فقط')"><span>ℹ️</span>عن التطبيق</button>
+<button class="setcard f" onclick="alert('تــــــــابع 10.8 — '+(window.TABIE_EDITION||'نسخة اللابتوب')+' — قنوات مجانية قانونية فقط')"><span>ℹ️</span>عن التطبيق</button>
 </div></section>
 </main>
-<div class="bottom"><span>OK اختيار • الأسهم للتنقل • رجوع</span><span id="verLbl">الإصدار 10.8 • نسخة الويب</span></div>
+<div class="bottom"><span>OK اختيار • الأسهم للتنقل • رجوع</span><span id="verLbl">الإصدار 10.8 • نسخة اللابتوب</span></div>
 
 <div id="astroBar"><img src="astro.jpg" alt="استرو"><input id="astroIn" placeholder="قول: شغّل MBC1 أو افتح الإعدادات وكبّر الحجم"><button class="f" id="micBtn">🎤</button><button class="f" id="astroGo">نفّذ</button><div id="astroReply">أنا استرو ⭐ أساعدك في التطبيق بس</div></div>
 
@@ -159,7 +159,7 @@ focusFirst();
   else if(param=='web')localStorage.removeItem('tabie_edition');
   else if(appMode&&localStorage.getItem('tabie_edition')=='exe')isExe=true;
  }catch(e){}
- window.TABIE_EDITION=isExe?'نسخة اللابتوب (EXE)':'نسخة الويب';
+ window.TABIE_EDITION='نسخة اللابتوب';
  var a=document.getElementById('editionLbl'),b=document.getElementById('verLbl');
  if(a)a.textContent=window.TABIE_EDITION;
  if(b)b.textContent='الإصدار 10.8 • '+window.TABIE_EDITION;
@@ -216,6 +216,22 @@ document.getElementById('updNow').onclick=function(){
  }catch(e){done()}
 };
 setTimeout(check,2500); setInterval(check,60000);
+})();
+</script>
+
+<script>
+// PWA install (free route, no unsigned EXE / no Smart App Control block): browser installs نسخة اللابتوب as a real app.
+(function(){try{if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js');}catch(e){}
+var btn=document.getElementById('installBtn'),deferred=null,installed=false;
+try{installed=matchMedia('(display-mode: standalone)').matches||matchMedia('(display-mode: minimal-ui)').matches}catch(e){}
+if(new URLSearchParams(location.search).get('app')==='exe')installed=true;
+function show(){if(btn&&!installed)btn.style.display=''}
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;show();if(new URLSearchParams(location.search).has('install'))setTimeout(function(){if(btn)btn.click()},600)});
+window.addEventListener('appinstalled',function(){installed=true;if(btn)btn.style.display='none';alert('تم تثبيت نسخة اللابتوب ✅ افتحها من سطح المكتب أو قائمة ابدأ')});
+if(btn)btn.onclick=async function(){if(deferred){deferred.prompt();var r=await deferred.userChoice;if(r&&r.outcome==='accepted'){btn.style.display='none'}deferred=null;return}
+ if(navigator.install){try{await navigator.install();return}catch(e){}}
+ alert('للتثبيت: اضغط أيقونة التثبيت في شريط عنوان المتصفح، أو القائمة ⋯ ← التطبيقات ← تثبيت هذا الموقع كتطبيق. بدون تحميل EXE وبدون تحذير ويندوز.')};
+if(new URLSearchParams(location.search).has('install')){show();setTimeout(show,1500)}
 })();
 </script>
 </body></html>
