@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "date": "2026-12-30",
-  "changelog": "Smart 1.4 — boot logo + loading bar, status chips, large app cards, picture modes",
-  "apkUrl": "https://apps-uae.vercel.app/Smart-1.0-v1.4.apk"
+  "changelog": "Smart 1.5 — Smart Glass HTML UI, rotating globe, hero banner, settings sidebar, PIN lock, UI sounds, real device data only",
+  "apkUrl": "https://apps-uae.vercel.app/Smart-1.0-v1.5.apk"
 }
