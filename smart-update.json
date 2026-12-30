@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "date": "2026-12-30",
-  "changelog": "Smart 1.2 — in-Smart Wi-Fi/Bluetooth, motion setup with country/time, tidy icons, Edit Home",
-  "apkUrl": "https://apps-uae.vercel.app/Smart-1.0-v1.2.apk"
+  "changelog": "Smart 1.3 — new deep-navy glass design, two-column setup, tidy real app icons",
+  "apkUrl": "https://apps-uae.vercel.app/Smart-1.0-v1.3.apk"
 }
